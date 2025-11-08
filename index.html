@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Laura — Smart Expat Navigator • Landing</title>
+  <meta name="description" content="Laura — Smart Navigator para expatriados que llegan a España. Trámites, vivienda y comunidad en un solo lugar." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom small utilities */
+    .glass {
+      backdrop-filter: blur(6px) saturate(120%);
+      background: rgba(255,255,255,0.55);
+      -webkit-backdrop-filter: blur(6px) saturate(120%);
+    }
+    /* Hero decorative images fallback styling */
+    .hero-bg {
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+    /* subtle focus ring for accessibility */
+    .focus-ring:focus {
+      outline: 3px solid rgba(99,102,241,0.25);
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="antialiased bg-gray-50 text-gray-800">
+
+  <!-- Top Nav -->
+  <header class="w-full border-b bg-white/60 sticky top-0 backdrop-blur z-40">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-600 to-pink-500 flex items-center justify-center text-white font-semibold">L</div>
+        <div>
+          <a href="#" class="text-lg font-semibold">Laura</a>
+          <div class="text-xs text-gray-500">Smart Expat Navigator</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#features" class="hover:text-indigo-600">Features</a>
+        <a href="#how" class="hover:text-indigo-600">How it Works</a>
+        <a href="#personas" class="hover:text-indigo-600">Personas</a>
+        <a href="#contact" class="text-white bg-indigo-600 px-4 py-2 rounded-md shadow hover:bg-indigo-700">Get Started</a>
+      </nav>
+
+      <!-- Mobile menu (simple) -->
+      <div class="md:hidden">
+        <button id="openMenu" aria-label="Open menu" class="p-2 rounded-md focus-ring">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile panel -->
+    <div id="mobilePanel" class="hidden md:hidden border-t bg-white/80">
+      <div class="px-6 py-4 flex flex-col gap-3">
+        <a href="#features" class="py-2">Features</a>
+        <a href="#how" class="py-2">How it Works</a>
+        <a href="#personas" class="py-2">Personas</a>
+        <a href="#contact" class="py-2 text-indigo-600 font-semibold">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section
+      id="hero"
+      class="hero-bg relative"
+      style="min-height: 72vh; background-image: linear-gradient(180deg, rgba(15,23,42,0.55) 0%, rgba(15,23,42,0.45) 40%, rgba(255,255,255,0.05) 100%), url('https://www.freepik.es/foto-gratis/equipo-joven-trabajando-juntos-usando-computadora-portatil_5913114.htm#fromView=search&page=1&position=8&uuid=0c355cc2-ceeb-4c43-9c8f-5d3416fa78b7&query=Expats+Working');">
+      <div class="max-w-7xl mx-auto px-6 py-20 lg:py-28">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          <div class="text-white">
+            <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight drop-shadow-lg">Meet <span class="text-indigo-400">Laura</span>, your smart navigator to settle in Spain</h1>
+            <p class="mt-6 text-lg text-indigo-100 max-w-2xl">From paperwork to neighborhoods and local connections — Laura guides professionals to install quickly, affordably, and with confidence. Real guidance, real people, real results.</p>
+
+            <div class="mt-8 flex flex-col sm:flex-row gap-4">
+              <a href="#contact" class="inline-flex items-center justify-center gap-2 px-5 py-3 bg-indigo-500 hover:bg-indigo-600 text-white rounded-md shadow">
+                Get started — Free Trial
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 ml-1" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 15.707a1 1 0 010-1.414L13.586 11H4a1 1 0 110-2h9.586l-3.293-3.293a1 1 0 111.414-1.414l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0z" clip-rule="evenodd" /></svg>
+              </a>
+
+              <a href="#how" class="inline-flex items-center gap-2 px-5 py-3 bg-white/90 hover:bg-white rounded-md text-gray-800">
+                How it works
+              </a>
+            </div>
+
+            <div class="mt-6 flex items-center gap-6">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white">✓</div>
+                <div class="text-sm text-indigo-100">NIE, empadronamiento & SS guidance</div>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white">★</div>
+                <div class="text-sm text-indigo-100">Local community matching</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero card: quick sign up -->
+          <div class="bg-white rounded-2xl shadow-xl overflow-hidden glass p-6">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-semibold">L</div>
+              <div>
+                <div class="text-sm font-semibold">Laura — Smart Expat Navigator</div>
+                <div class="text-xs text-gray-600">Pilot in Madrid & Barcelona</div>
+              </div>
+            </div>
+
+            <form id="heroForm" class="mt-6 grid gap-3" onsubmit="return false;">
+              <label class="text-xs text-gray-600">Where are you moving from?</label>
+              <input id="origin" class="focus-ring block w-full rounded-md border-gray-200 shadow-sm px-3 py-2" placeholder="Country / City (e.g., Mexico City)" required>
+
+              <label class="text-xs text-gray-600">Arrival date</label>
+              <input id="arrival" type="date" class="focus-ring block w-full rounded-md border-gray-200 shadow-sm px-3 py-2" required>
+
+              <label class="text-xs text-gray-600">Profile</label>
+              <select id="profile" class="focus-ring block w-full rounded-md border-gray-200 shadow-sm px-3 py-2">
+                <option value="employee">Employee (relocation)</option>
+                <option value="freelancer">Freelancer / Nomad</option>
+                <option value="student">Student</option>
+                <option value="family">Family</option>
+              </select>
+
+              <button id="heroSubmit" class="mt-3 w-full inline-flex items-center justify-center gap-2 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-md">Start my plan</button>
+
+              <p class="text-xs text-gray-500 mt-2">We will send a personalized checklist to your email once you complete contact below.</p>
+            </form>
+
+            <div id="heroMsg" class="hidden mt-3 text-sm text-green-600"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- decorative SVG wave -->
+      <div class="absolute bottom-0 left-0 right-0">
+        <svg viewBox="0 0 1440 80" class="w-full" preserveAspectRatio="none">
+          <path d="M0,32 C360,96 1080,0 1440,64 L1440 80 L0 80 Z" fill="rgba(255,255,255,0.85)"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="max-w-7xl mx-auto px-6 py-16">
+      <div class="text-center">
+        <h2 class="text-3xl font-bold">What Laura helps you with</h2>
+        <p class="mt-3 text-gray-600 max-w-2xl mx-auto">Practical, step-by-step guidance for the critical first days and weeks. From forms to friendships.</p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 bg-white rounded-xl shadow">
+          <div class="w-12 h-12 bg-indigo-50 rounded-md flex items-center justify-center text-indigo-600">📄</div>
+          <h3 class="mt-4 font-semibold">Paperwork made simple</h3>
+          <p class="mt-2 text-gray-600 text-sm">NIE, empadronamiento and social security — guided walkthroughs with downloadable templates.</p>
+        </div>
+
+        <div class="p-6 bg-white rounded-xl shadow">
+          <div class="w-12 h-12 bg-indigo-50 rounded-md flex items-center justify-center text-indigo-600">🏘️</div>
+          <h3 class="mt-4 font-semibold">Housing & neighborhood tips</h3>
+          <p class="mt-2 text-gray-600 text-sm">Smart suggestions for neighborhoods based on your budget and lifestyle, with local microtips.</p>
+        </div>
+
+        <div class="p-6 bg-white rounded-xl shadow">
+          <div class="w-12 h-12 bg-indigo-50 rounded-md flex items-center justify-center text-indigo-600">🤝</div>
+          <h3 class="mt-4 font-semibold">Community matchmaking</h3>
+          <p class="mt-2 text-gray-600 text-sm">Match with peer expats and local mentors for quick questions and social onboarding.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="bg-indigo-50">
+      <div class="max-w-7xl mx-auto px-6 py-16">
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h3 class="text-2xl font-bold">How Laura works — simple flow</h3>
+            <ol class="mt-6 space-y-6 text-gray-700">
+              <li>
+                <strong class="text-indigo-600">1. Quick profile</strong> — tell Laura where you come from, your arrival date and situation.
+              </li>
+              <li>
+                <strong class="text-indigo-600">2. Personalized checklist</strong> — instant plan for the first 30 days with priorities and timelines.
+              </li>
+              <li>
+                <strong class="text-indigo-600">3. Guided completion</strong> — step-by-step chat, document preview, and links to official sites.
+              </li>
+              <li>
+                <strong class="text-indigo-600">4. Local connections</strong> — meetups, local mentors and verified recommendations via micro-events.
+              </li>
+            </ol>
+
+            <div class="mt-6">
+              <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 bg-indigo-600 text-white rounded-md">Try the pilot — Sign up</a>
+            </div>
+          </div>
+
+          <div>
+            <!-- use one of the provided image URLs as an illustration (replace if needed) -->
+            <div class="rounded-xl overflow-hidden shadow-lg">
+              <img src="https://www.freepik.es/foto-gratis/dia-oficina-agencia-viajes_65361906.htm#fromView=search&page=1&position=1&uuid=0c355cc2-ceeb-4c43-9c8f-5d3416fa78b7&query=Expats+Working"
+                   alt="Team working - illustration"
+                   class="w-full h-64 object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personas -->
+    <section id="personas" class="max-w-7xl mx-auto px-6 py-16">
+      <div class="text-center">
+        <h2 class="text-2xl font-bold">User Personas we help</h2>
+        <p class="mt-2 text-gray-600">Profiles built from real needs: professionals, families, students and nomads.</p>
+      </div>
+
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Persona 1 -->
+        <article class="bg-white p-5 rounded-xl shadow">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-md bg-indigo-100 flex items-center justify-center text-indigo-600">👩‍💻</div>
+            <div>
+              <div class="font-semibold">Sophie, 32</div>
+              <div class="text-xs text-gray-500">Engineer, Barcelona</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-gray-600">Fast onboarding for tech professionals with verified paperwork flows and community meetups.</p>
+        </article>
+
+        <!-- Persona 2 -->
+        <article class="bg-white p-5 rounded-xl shadow">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-md bg-indigo-100 flex items-center justify-center text-indigo-600">👨‍👩‍👧‍👦</div>
+            <div>
+              <div class="font-semibold">Juan Carlos, 45</div>
+              <div class="text-xs text-gray-500">Executive, Madrid (family)</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-gray-600">Family onboarding: schools, health and neighborhood guidance with local mentors.</p>
+        </article>
+
+        <!-- Persona 3 -->
+        <article class="bg-white p-5 rounded-xl shadow">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-md bg-indigo-100 flex items-center justify-center text-indigo-600">🎨</div>
+            <div>
+              <div class="font-semibold">Lina, 27</div>
+              <div class="text-xs text-gray-500">Student, Valencia</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-gray-600">Micro-learning cultural tips plus local student maps and events to find friends faster.</p>
+        </article>
+
+        <!-- Persona 4 -->
+        <article class="bg-white p-5 rounded-xl shadow">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-md bg-indigo-100 flex items-center justify-center text-indigo-600">🌍</div>
+            <div>
+              <div class="font-semibold">James, 38</div>
+              <div class="text-xs text-gray-500">Nomad, Málaga</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-gray-600">Legal & tax quick-checks, co-living recommendations and nomad perks to stabilise life on the move.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA strip -->
+    <section class="bg-gradient-to-r from-indigo-600 to-pink-500 text-white py-12">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <h4 class="text-xl font-semibold">Ready to move with confidence?</h4>
+          <p class="mt-1 text-indigo-100">Join the Laura pilot: streamlined paperwork, trusted local tips and community support.</p>
+        </div>
+        <div>
+          <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 bg-white text-indigo-600 rounded-md font-semibold shadow">Sign up for pilot</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Form -->
+    <section id="contact" class="max-w-4xl mx-auto px-6 py-16">
+      <div class="bg-white rounded-2xl shadow-lg p-8">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <h3 class="text-2xl font-bold">Contact & Pilot sign-up</h3>
+            <p class="mt-2 text-gray-600">Tell us a bit about your needs and we’ll prepare your onboarding checklist.</p>
+
+            <dl class="mt-6 space-y-4 text-sm text-gray-700">
+              <div>
+                <dt class="font-semibold">Email</dt>
+                <dd class="text-gray-600">mariofrancoruiz88@gmail.com</dd>
+              </div>
+              <div>
+                <dt class="font-semibold">Pilot cities</dt>
+                <dd class="text-gray-600">Madrid & Barcelona (expanding soon)</dd>
+              </div>
+              <div>
+                <dt class="font-semibold">Support</dt>
+                <dd class="text-gray-600">You will receive a personalized plan within 48 hours.</dd>
+              </div>
+            </dl>
+
+            <div class="mt-6 text-xs text-gray-500">We respect your privacy. By signing up you accept to receive emails related to the service.</div>
+          </div>
+
+          <div>
+            <form id="contactForm" class="grid gap-3">
+              <input type="hidden" id="source" value="landing-laura">
+
+              <label class="text-xs text-gray-600">Full name</label>
+              <input id="fullName" name="name" class="focus-ring block w-full rounded-md border-gray-200 shadow-sm px-3 py-2" placeholder="Your full name" required>
+
+              <label class="text-xs text-gray-600">Email</label>
+              <input id="email" type="email" name="email" class="focus-ring block w-full rounded-md border-gray-200 shadow-sm px-3 py-2" placeholder="you@example.com" required>
+
+              <label class="text-xs text-gray-600">City you're moving to</label>
+              <input id="city" name="city" class="focus-ring block w-full rounded-md border-gray-200 shadow-sm px-3 py-2" placeholder="Madrid, Barcelona..." required>
+
+              <label class="text-xs text-gray-600">Arrival date</label>
+              <input id="date" type="date" name="arrival" class="focus-ring block w-full rounded-md border-gray-200 shadow-sm px-3 py-2">
+
+              <label class="text-xs text-gray-600">Tell us briefly your main pain or goal</label>
+              <textarea id="message" name="message" rows="3" class="focus-ring block w-full rounded-md border-gray-200 shadow-sm px-3 py-2" placeholder="e.g., I need help with NIE and finding family-friendly housing"></textarea>
+
+              <div class="flex items-center gap-3 mt-2">
+                <button id="contactSubmit" type="submit" class="inline-flex items-center gap-2 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-md">Request pilot access</button>
+                <button id="contactAlt" type="button" class="inline-flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-md" onclick="openMailClient()">Or send email</button>
+              </div>
+
+              <div id="formMsg" class="mt-3 text-sm"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t">
+      <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-sm text-gray-600">&copy; <span id="year"></span> Laura • Smart Expat Navigator</div>
+        <div class="flex items-center gap-4 text-sm">
+          <a href="#" class="hover:text-indigo-600">Privacy</a>
+          <a href="#" class="hover:text-indigo-600">Terms</a>
+          <a href="mailto:mariofrancoruiz88@gmail.com" class="hover:text-indigo-600">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Scripts -->
+  <script>
+    // === CONFIG: Replace this endpoint with your real backend endpoint ===
+    // If you don't have one yet, the form will fallback to open a mail client with prefilled email.
+    const CONTACT_ENDPOINT = "/api/contact"; // <-- REPLACE with your endpoint (e.g., https://yourdomain.com/api/contact)
+    const CONTACT_EMAIL = "mariofrancoruiz88@gmail.com";
+
+    // Populate year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const openMenu = document.getElementById('openMenu');
+    const mobilePanel = document.getElementById('mobilePanel');
+    if (openMenu) {
+      openMenu.addEventListener('click', () => {
+        mobilePanel.classList.toggle('hidden');
+      });
+    }
+
+    // Hero quick form submit (creates a simple lead and triggers contact flow)
+    document.getElementById('heroSubmit').addEventListener('click', async () => {
+      const origin = document.getElementById('origin').value || '';
+      const arrival = document.getElementById('arrival').value || '';
+      const profile = document.getElementById('profile').value || '';
+      const msg = document.getElementById('heroMsg');
+
+      const payload = {
+        name: 'Quick lead',
+        origin, arrival, profile, source: 'hero-quick'
+      };
+
+      try {
+        // Try POST to endpoint
+        const res = await fetch(CONTACT_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (res.ok) {
+          msg.classList.remove('hidden', 'text-red-600');
+          msg.classList.add('text-green-600');
+          msg.textContent = 'Thanks! We received your quick request. Check your email for next steps.';
+        } else {
+          throw new Error('Server error');
+        }
+      } catch (err) {
+        // Fallback: open mail client with prefilled body
+        msg.classList.remove('hidden', 'text-green-600');
+        msg.classList.add('text-red-600');
+        msg.innerHTML = 'Could not send via API. <a href="mailto:' + CONTACT_EMAIL + '?subject=Quick%20lead%20from%20Laura&body=' + encodeURIComponent(JSON.stringify(payload, null, 2)) + '" class="underline">Send us an email</a>';
+      }
+    });
+
+    // Contact form handling with graceful fallback
+    document.getElementById('contactForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const submitBtn = document.getElementById('contactSubmit');
+      const msgBox = document.getElementById('formMsg');
+      submitBtn.disabled = true;
+      submitBtn.classList.add('opacity-60');
+
+      const data = {
+        name: document.getElementById('fullName').value,
+        email: document.getElementById('email').value,
+        city: document.getElementById('city').value,
+        arrival: document.getElementById('date').value,
+        message: document.getElementById('message').value,
+        source: document.getElementById('source').value
+      };
+
+      try {
+        const res = await fetch(CONTACT_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data)
+        });
+
+        if (res.ok) {
+          msgBox.className = 'mt-3 text-sm text-green-600';
+          msgBox.textContent = 'Thanks! Your request has been submitted. We will contact you within 48 hours.';
+          // Optionally clear the form
+          document.getElementById('contactForm').reset();
+        } else {
+          throw new Error('Server responded with ' + res.status);
+        }
+      } catch (err) {
+        // Fallback: open mail client
+        msgBox.className = 'mt-3 text-sm text-red-600';
+        msgBox.innerHTML = 'Could not send via API. You can <a href="mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Pilot request from Laura') + '&body=' + encodeURIComponent(JSON.stringify(data, null, 2)) + '" class="underline">send us an email</a> or try again later.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-60');
+      }
+    });
+
+    // Secondary button: open default mail client
+    function openMailClient() {
+      const name = encodeURIComponent(document.getElementById('fullName').value || '');
+      const body = encodeURIComponent(
+        "Name: " + (document.getElementById('fullName').value || '') + "\\n" +
+        "Email: " + (document.getElementById('email').value || '') + "\\n" +
+        "City: " + (document.getElementById('city').value || '') + "\\n" +
+        "Arrival: " + (document.getElementById('date').value || '') + "\\n" +
+        "Message: " + (document.getElementById('message').value || '')
+      );
+      window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Pilot request from " + (name || 'Interested user')) + "&body=" + body;
+    }
+
+    // Small progressive enhancement: lazy-load images to reduce initial load
+    // If images can't be loaded (because provided URLs point to pages), they will fail silently.
+    document.addEventListener("DOMContentLoaded", function () {
+      const imgs = document.querySelectorAll('img');
+      imgs.forEach(img => {
+        img.loading = 'lazy';
+      });
+    });
+
+    // NOTE TO DEVELOPER: Replace CONTACT_ENDPOINT with your actual POST endpoint.
+    // If you want a simple test backend quickly, you can use services like:
+    // - https://webhook.site (for testing incoming requests)
+    // - Netlify Functions / Vercel Serverless / Firebase Functions for lightweight endpoints
+    // The form sends JSON { name, email, city, arrival, message, source }.
+  </script>
+
+  <!--
+    IMPORTANT NOTES & INSTRUCTIONS (please read and update before deploying):
+
+    1) IMAGES:
+       - You provided the following external URLs. Some are Freepik page URLs (not direct image files).
+         Browser image elements may not render if the URL points to an HTML page instead of an image file.
+         Current external image src values used (as provided):
+           * https://www.freepik.es/foto-gratis/equipo-joven-trabajando-juntos-usando-computadora-portatil_5913114.htm#fromView=search&page=1&position=8&uuid=0c355cc2-ceeb-4c43-9c8f-5d3416fa78b7&query=Expats+Working
+           * https://www.freepik.es/foto-gratis/dia-oficina-agencia-viajes_65361906.htm#fromView=search&page=1&position=1&uuid=0c355cc2-ceeb-4c43-9c8f-5d3416fa78b7&query=Expats+Working
+           * https://www.freepik.es/foto-gratis/equipo-joven-trabajando-juntos-usando-computadora-portatil_5913160.htm#fromView=search&page=1&position=7&uuid=0c355cc2-ceeb-4c43-9c8f-5d3416fa78b7&query=Expats+Working
+
+       - Recommended: obtain direct image file URLs or download and host local images.
+         Example local filenames to replace the current src values:
+           * local-hero-1.jpg
+           * local-illustration-1.jpg
+           * local-team-1.jpg
+
+       - To use local images, replace the img src or CSS background-image with e.g.:
+           url('/assets/local-hero-1.jpg')
+
+    2) ENDPOINT:
+       - Replace the CONTACT_ENDPOINT constant in the script with your real API endpoint (full URL).
+       - The form sends JSON. If your backend expects form-encoded data, update fetch headers & body accordingly.
+
+    3) EMAIL:
+       - Contact fallback email set to: mariofrancoruiz88@gmail.com
+
+    4) DEPLOY:
+       - This is a single-file HTML landing. For production, serve it from HTTPS and consider:
+         * Optimizing and hosting images
+         * Adding analytics, cookie consent
+         * Securing the backend endpoint (reCAPTCHA or rate-limits)
+
+    5) CUSTOMIZATION:
+       - Fonts: You can link a Google Font in the head for refined typography.
+       - Translations: The page is primarily Spanish-friendly; adjust content as needed.
+
+    If you want, I can:
+      • Replace image links with direct image files if you provide them.
+      • Generate a minimal serverless function (Netlify/Vercel) sample to accept the contact POST.
+      • Export this landing into a zip with local placeholder images.
+  -->
+
+</body>
+</html>
